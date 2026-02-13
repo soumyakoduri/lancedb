@@ -39,3 +39,4 @@ napi-build = "2.1"
 default = ["remote", "lancedb/default"]
 fp16kernels = ["lancedb/fp16kernels"]
 remote = ["lancedb/remote"]
+rgw-sal = ["lancedb/rgw-sal"]

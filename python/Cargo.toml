@@ -41,3 +41,4 @@ pyo3-build-config = { version = "0.25", features = [
 default = ["remote", "lancedb/default"]
 fp16kernels = ["lancedb/fp16kernels"]
 remote = ["lancedb/remote"]
+rgw-sal = ["lancedb/rgw-sal"]
