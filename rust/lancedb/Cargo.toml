@@ -112,6 +112,7 @@ aws = ["lance/aws", "lance-io/aws", "lance-namespace-impls/dir-aws"]
 oss = ["lance/oss", "lance-io/oss", "lance-namespace-impls/dir-oss"]
 gcs = ["lance/gcp", "lance-io/gcp", "lance-namespace-impls/dir-gcp"]
 azure = ["lance/azure", "lance-io/azure", "lance-namespace-impls/dir-azure"]
+rgw = ["lance-io/rgw"]
 huggingface = [
     "lance/huggingface",
     "lance-io/huggingface",
@@ -156,6 +157,10 @@ name = "ivf_pq"
 [[example]]
 name = "hybrid_search"
 required-features = ["sentence-transformers"]
+
+[[example]]
+name = "rgw_integration"
+required-features = ["rgw"]
 
 [package.metadata.docs.rs]
 all-features = true
