@@ -38,7 +38,7 @@ pub use lance_encoding::version::LanceFileVersion;
 use lance_io::object_store::StorageOptions;
 use lance_io::object_store::{StorageOptionsAccessor, StorageOptionsProvider};
 
-mod create_table;
+pub mod create_table;
 
 fn merge_storage_options(
     store_params: &mut ObjectStoreParams,
